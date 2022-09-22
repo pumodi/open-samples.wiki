@@ -13,6 +13,14 @@ Required Specs:
 * Mono or Stereo files are accepted. No multichannel or polywavs please.
 * We are currently creating guidelines for embedded metadata. For the time being, please do not include BWF metadata tags.
 
+### Github Specific Requirements
+
+Github has some requirements as far as file sizes that we must adhere to. If your commits do not adhere to the following specs, Github may reject your push to the repo until you fix the issue.
+
+* Individual file sizes must be less than 100mb. What this means is no monoliths beyond a certain point/sample count. We are no longer using LFS so this is a hard rule.
+* Samples should aim to be < 10mb. Ideally, even smaller than that. A perfect target is 2-3mb maximum per file.
+* Any push from a local clone to the remote must be less than 2gb in total for all changes or additions. If your push is above 2gb in size, Github will reject your push. This can occur if pushing a single large commit or multiple commits that total 2gb in overall changes when pushed together. This may require you to unstage your changes and try again. Please be careful.
+
 ## Samplers and Playback Engines Supported
 
 We aim to support as many sampler formats as possible. We will not necessarily create a patch for every format, though you are welcome to submit a patch for a specific patch!
